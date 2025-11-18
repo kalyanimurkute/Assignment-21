@@ -1,0 +1,13 @@
+.color-opt {
+  background-color: #6699ff;
+  padding: 5px 10px;
+  margin: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 20px;
+  height: 30px;
+}
+.color-opt:hover {
+    border: 1px solid rgb(6, 6, 91);
+    box-shadow: 0 2px 4px rgba(1, 27, 90, 0.1);
+}
