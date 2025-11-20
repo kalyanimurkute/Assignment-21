@@ -18,7 +18,7 @@ function Home() {
         }}
       >
         <div className="body-cont">
-        <h3 className="head">playing with emoj editor</h3>
+        <h3 className="head">playing with emoj editor 😎</h3>
         <p className="desc">This is the emoji editor using the usestate and useeffect.</p>
 
         <div className="emoj-box" 
